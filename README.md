@@ -1,3 +1,5 @@
+This project has moved to https://github.com/ZOOZ-protocol
+
 # digital-voting-system
 The Role of Blockchain Technology in Digital Voting System
 ![title](https://cdn-images-1.medium.com/max/800/1*FaNFBDr55TBnGAWz1jqArA.jpeg)
